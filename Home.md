@@ -1,4 +1,4 @@
-Welcome to the fireshare wiki!
+Welcome to the Fireshare wiki!
 
 
-[Notifications](fireshare/wiki/Notifications)
+[Notifications](https://github.com/ShaneIsrael/fireshare/wiki/Notifications)
